@@ -1,5 +1,5 @@
 context:
-  version: "43.2"
+  version: "43.3"
 
 package:
   name: pydeephaven
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/deephaven/deephaven-core/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 42eabbc386c9fdaf9efa6aa353a36965344ff7412bc823df36f5203d7210f7f2
+  sha256: d7f257951ddd4e27b3c5ec51731dfd748b7c0181c709ae4afb865e0682dc23c3
 
 build:
   noarch: python
